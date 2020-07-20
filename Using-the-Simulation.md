@@ -1,4 +1,4 @@
-1) Select the experimental model you want to use: **Pithed Rat** for a pithed rat experiment (where a pithing wire has been inserted into the spinal cord ) or **Normal Rat** for an experiment on a rat with an intact spinal cord and full baroreceptor reflexes.
+a) Select the experimental model you want to use: **Pithed Rat** for a pithed rat experiment (where a pithing wire has been inserted into the spinal cord ) or **Normal Rat** for an experiment on a rat with an intact spinal cord and full baroreceptor reflexes.
 
 ![image](https://user-images.githubusercontent.com/3098042/87935744-92c5fa80-ca89-11ea-9f57-281f9fc54883.png)
 
@@ -6,7 +6,7 @@ Then click **New Experiment** to initiate the experiment. (Note. Clicking **New
 
 
 
-2) Click the **Start** button to start the chart recorder running.
+b) Click the **Start** button to start the chart recorder running.
 
 ![image](https://user-images.githubusercontent.com/3098042/87939128-7b8a0b80-ca8f-11ea-85d7-5783aecb0578.png)
 
