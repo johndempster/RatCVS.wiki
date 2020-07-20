@@ -2,7 +2,7 @@
 
 
 
-1.Then click **New Experiment** to initiate the experiment. (Note. Clicking **New Experiment** will clear any existing experimental results from the chart.).
+1. Then click **New Experiment** to initiate the experiment. (Note. Clicking **New Experiment** will clear any existing experimental results from the chart.).
 
 1. Click the **Start** button to start the chart recorder running.
 
