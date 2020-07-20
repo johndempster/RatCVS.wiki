@@ -1,14 +1,14 @@
-1. Select the experimental model you want to use: **Pithed Rat** for a pithed rat experiment (where a pithing wire has been inserted into the spinal cord ) or **Normal Rat** for an experiment on a rat with an intact spinal cord and full baroreceptor reflexes.
+1) Select the experimental model you want to use: **Pithed Rat** for a pithed rat experiment (where a pithing wire has been inserted into the spinal cord ) or **Normal Rat** for an experiment on a rat with an intact spinal cord and full baroreceptor reflexes.
 
 ![image](https://user-images.githubusercontent.com/3098042/87935744-92c5fa80-ca89-11ea-9f57-281f9fc54883.png)
 
-1. Then click **New Experiment** to initiate the experiment. (Note. Clicking **New Experiment** will clear any existing experimental results from the chart.).
+Then click **New Experiment** to initiate the experiment. (Note. Clicking **New Experiment** will clear any existing experimental results from the chart.).
 
-1. Click the **Start** button to start the chart recorder running.
+2) Click the **Start** button to start the chart recorder running.
 
 
 
-1. To inject a drug into the animal’s circulation : select a drug from from either the Agonist or Antagonist list or an unknown drug from the Unknowns list.
+3) To inject a drug into the animal’s circulation : select a drug from from either the Agonist or Antagonist list or an unknown drug from the Unknowns list.
 
 
 
